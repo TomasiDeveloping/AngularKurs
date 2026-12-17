@@ -37,7 +37,7 @@
   },
   "devDependencies": {
     "@angular-devkit/build-angular": "~22.3.1",
-    "@angular/cli": "~21.2.28",
+    "@angular/cli": "~22.3.2",
     "@angular/compiler-cli": "~10.1.5",
     "@ngrx/store": "^10.0.1",
     "@nguniversal/builders": "^10.1.0",
